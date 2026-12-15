@@ -1,0 +1,14 @@
+# Data and output directories
+rawdata/
+refseq/
+metadata/
+results/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
